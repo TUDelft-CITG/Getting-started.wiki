@@ -1,0 +1,1 @@
+We share code via GitHub. Access to repositories is arranged through so-called 'teams'. As a first step you should **create a github account** and **send it to the repository administrators** so that they can put you in the appropriate teams. 
