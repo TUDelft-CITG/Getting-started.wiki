@@ -1,4 +1,4 @@
-When your code is more mature it is convenient to create a package. This can be done with the [pyscaffold package](https://pyscaffold.org).
+When your code is more mature it may be convenient to create a package. This can be done with the [pyscaffold package](https://pyscaffold.org).
 
     putup myproject -p mypackage -l gpl3
 
