@@ -4,4 +4,4 @@ Notebooks are webbased documents that allow you to write and run computer code (
 * [How do I install jupyter notebook](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/install.html)
 * [How do I run a jupyter notebook](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html)
 
-Once your code is more mature, it may be worthwhile to transfer generic elements of your code to a [package](W.orking with packages)
+Once your code is more mature, it may be worthwhile to transfer generic elements of your code to a [package](Working with packages)
