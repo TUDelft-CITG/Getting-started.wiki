@@ -7,3 +7,4 @@ How to get started:
    * [[Working with notebooks]]
    * [[Working with packages]]
    * [[Unit testing]]
+   * [[Working with SubVersion]]
