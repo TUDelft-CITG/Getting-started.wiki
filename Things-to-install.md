@@ -4,5 +4,5 @@ To start collaborating with your fellow students, you need to install a few thin
 * Git client - this application helps you to work with git version control
    * **[SourceTree](https://www.sourcetreeapp.com/)**
 * (Python) editor - to edit code you probably will want to use a dedicated application
-   * **[Code editor](https://code.visualstudio.com/)**
+   * **[Visual Studio Code](https://code.visualstudio.com/)**
    * **[PyCharm](https://www.jetbrains.com/pycharm/)**
