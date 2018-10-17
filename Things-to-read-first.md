@@ -4,4 +4,4 @@
 * The master branch should always contain workable code (ideally with one or more example applications in a notebook).
 * When working together on the same repository it is good practice to use the 'four eyes' principle (ask a colleague to review your pull request).
 * When working on a repository share your to do's, actions in progress, under review and finished in a project. This will help others to understand what you are doing. 
-* When you are new, experiment in separate repositories or branches, rather than 'disturbing' ongoing work of others. When you are unsure what to do ask!
+* When you are new, experiment in separate repositories or branches, rather than 'disturbing' ongoing work of others. When you are unsure what to do, **ask**!
