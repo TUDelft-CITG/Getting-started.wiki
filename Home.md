@@ -8,3 +8,4 @@ How to get started:
    * [[Working with packages]]
    * [[Unit testing]]
    * [[Working with SubVersion]]
+   * [[Getting started with python]]
