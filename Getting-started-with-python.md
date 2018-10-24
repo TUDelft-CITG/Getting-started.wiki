@@ -2,6 +2,6 @@
 * [After Hours Programming](http://www.afterhoursprogramming.com/tutorial/Python/Overview/)
 * [Think Python: How to Think Like a Computer Scientist](http://www.greenteapress.com/thinkpython/html/index.html)
 
-Excellent starting point for those with programming background, but not in Python.
+Excellent introduction and reference book for engineers with some programming background.
 * [A Whirlwind Tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/)
 
