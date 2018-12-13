@@ -7,7 +7,7 @@ Notebooks are webbased documents that allow you to write and run computer code (
 
 Once your code is more mature, it may be worthwhile to transfer generic elements of your code to a [[package|Working with packages]].
 
-# ploy.ly
+# plot.ly
 You can make interactive plot.y plots inside your notebook with this exanmple code. (Previously you needed to register with plot.ly, that is no longer the case.)
 ```
 import plotly
