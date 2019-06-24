@@ -7,5 +7,6 @@ How to get started:
    * [[Working with notebooks]]
    * [[Working with packages]]
    * [[Unit testing]]
+   * [[Releasing packages]]
    * [[Working with SubVersion]]
    * [[Getting started with python]]
