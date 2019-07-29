@@ -35,7 +35,7 @@ You can make use of a _Git client_ and a _Software development platform_.
 
 2. **Software development platform**
 
-   * **[Github](https://github.com/)** - a software development platform that can provide access control and collaboration features. 
+   * **[Github](https://github.com/)** - a software development platform that can provide access control and collaboration features. See _'[Things to arrange](https://github.com/TUDelft-CITG/Getting-started/wiki/Things-to-arrange)'_ 
 
 ***
 
