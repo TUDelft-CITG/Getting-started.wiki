@@ -27,9 +27,11 @@ Two types of Python software are recommended to use during your MSc Thesis at th
 You can make use of a _Git client_ and a _Software development platform_.
 1. **Git client**
 
-   [Overview of git clients](https://git-scm.com/downloads/guis/) >> A Git client is an application to help you work with git version control. SourceTree is highly recommended. 
-   * **[SourceTree](https://www.sourcetreeapp.com/)** - Sourcetree simplifies how you interact with your Git repositories. 
-     You can visualize and manage your repositories. <[Getting started with SourceTree](https://confluence.atlassian.com/get-started-with-sourcetree)>
+   A Git client is an application to help you work with git version control.
+
+   [Overview of git clients](https://git-scm.com/downloads/guis/) >>  SourceTree is highly recommended. 
+   
+   * **[SourceTree](https://www.sourcetreeapp.com/)** - visualize and manage your _Git repositories_. <[Getting started with SourceTree](https://confluence.atlassian.com/get-started-with-sourcetree)>
 
 2. **Software development platform**
 
