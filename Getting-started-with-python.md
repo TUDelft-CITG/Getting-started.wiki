@@ -4,3 +4,5 @@
 * [A Whirlwind Tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/)
 * [Fast lane Python](http://heather.cs.ucdavis.edu/~matloff/Python/PLN/FastLanePython.pdf)
 
+Interesting packages:
+* [**OpenTURNS**](http://openturns.github.io/openturns/latest/install.html) - An Open source initiative for the Treatment of Uncertainties, Risks'N Statistics
