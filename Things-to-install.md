@@ -29,9 +29,9 @@ You can make use of a _Git client_ and a _Software development platform_.
 
    A Git client is an application to help you work with git version control.
 
-   [Overview of git clients](https://git-scm.com/downloads/guis/) >>  SourceTree is highly recommended. 
+   [Overview of git clients](https://git-scm.com/downloads/guis/) >>  Git fork is highly recommended. 
    
-   * **[SourceTree](https://www.sourcetreeapp.com/)** - visualize and manage your _Git repositories_. <[Getting started with SourceTree](https://confluence.atlassian.com/get-started-with-sourcetree)>
+   * **[git-fork](https://git-fork.com/)** - visualize and manage your _Git repositories_.
 
 2. **Software development platform**
 
