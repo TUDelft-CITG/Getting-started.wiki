@@ -1,3 +1,16 @@
+Getting started
+# Download Fork on git-fork.com
+# Open Fork
+# Sign-up on GitHub (Join GitHub · GitHub)
+# Create a link between GitHub and Fork
+## Open Fork and create SSH link
+### File -> Configure SSH Keys -> New SSH key
+### Fill in Key File Name and Email
+### Copy Public Key (starting with: ssh-rsa ….)
+## Go to settings on GitHub in your own GitHub profile
+### Go to SSH and GPG keys
+### New SSH key -> Paste public key
+
 The following steps are needed to work with Fork to get files from, or commit files to, a GitHub repository
 # Create a Repository
 # Copy the repository weblink (https://github.com/....)
