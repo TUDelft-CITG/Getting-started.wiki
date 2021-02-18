@@ -1,0 +1,17 @@
+The following steps are needed to work with Fork to get files from, or commit files to, a GitHub repository
+# Create a Repository
+# Copy the repository weblink (https://github.com/....)
+# Open Fork
+    ## File -> Clone -> Paste weblink
+    ## Right click on Origin (below remotes) -> Change HTTPS to SSH
+    ## Click on edit
+    ## Test connection
+# Search for the File name on your local computer
+# Open this file
+# Copy files you want to transfer to GitHub to this
+# Open Fork
+## Go to changes
+## Click on the file and then stage (multiple files possible)
+## Enter a commit subject and click on commit
+## Go to All Commits -> Click on push -> Push
+# Open GitHub to see your files
