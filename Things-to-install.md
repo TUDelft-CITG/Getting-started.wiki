@@ -32,6 +32,7 @@ You can make use of a _Git client_ and a _Software development platform_.
    [Overview of git clients](https://git-scm.com/downloads/guis/) >>  Git fork is highly recommended. 
    
    * **[git-fork](https://git-fork.com/)** - visualize and manage your _Git repositories_.
+   * **[[working with fork]]**
 
 2. **Software development platform**
 
