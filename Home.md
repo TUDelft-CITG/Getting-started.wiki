@@ -9,3 +9,4 @@ How to get started:
    * [[Releasing packages]]
    * [[Working with SubVersion]]
    * [[Getting started with python]]
+   * [[Best practices when developing code]]
