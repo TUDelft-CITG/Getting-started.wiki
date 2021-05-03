@@ -8,6 +8,16 @@ Two types of Python software are recommended to use during your MSc Thesis at th
    [Overview of Python distributions](https://www.infoworld.com/article/3267976/anaconda-cpython-pypy-and-more-know-your-python-distributions.html) >> Anaconda is highly recommended. 
 
    * **[Anaconda](https://www.anaconda.com/)** - a free and open-source distribution of Python that aims to simplify package management and deployment. 
+   * **Windows**
+       * **[Anaconda install](https://youtu.be/QLDm2aQcyG8)** - video tutorial how to install Anaconda on Windows. 
+       * **[Create environment (CLI)](https://youtu.be/hSh256fmIHY)** - create anaconda environment on windows using the cli (command line interface). 
+       * **[Create environment (Navigator)](https://youtu.be/vqSJje2GqS0)** - create an anaconda environment using the anaconda navigator. 
+       * **[Anaconda uninstall](https://youtu.be/8L7tSGpJuyE)** - video tutorial how to uninstall Anaconda on Windows. 
+   * **OSX**
+       * **[Anaconda install](https://youtu.be/_0gQh7JDHIE)** - video tutorial how to install Anaconda on OSX. 
+       * **[Initialise shell](https://youtu.be/WzX-yKZiLe4)** - initialise shell for anaconda on OSX. 
+       * **[Create environment on OSX](https://youtu.be/cNB-0kMXG3Q)** - create an anaconda environmenton OSX. 
+       * **[Anaconda uninstall](https://youtu.be/Rft8anfu0sc)** - video tutorial how to uninstall Anaconda on OSX. 
 
      Using the _Anaconda Navigator_, a **[Jupyter notebook](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/what_is_jupyter.html)** can be launched and environments can be managed. The _Jupyter notebook_ is a server-client application that allows you to edit and run code via notebook documents in a web browser. 
 
