@@ -10,3 +10,4 @@ How to get started:
    * [[Working with SubVersion]]
    * [[Getting started with python]]
    * [[Best practices when developing code]]
+   * [[Best practices for open source development with companies]]
